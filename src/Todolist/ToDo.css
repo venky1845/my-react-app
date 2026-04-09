@@ -1,0 +1,71 @@
+body{
+    font-family: Arial;
+    background:#f4f6f8;
+}
+
+.todo-container{
+    width:500px;
+    margin:60px auto;
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.input-section{
+    margin-bottom:20px;
+}
+
+.input-section input{
+    padding:10px;
+    width:65%;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.input-section button{
+    padding:10px 15px;
+    margin-left:10px;
+    background:#028957;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.input-section button:hover{
+    background:#056028;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+th{
+    background:#d20d80;
+    color:white;
+}
+
+.delete-btn{
+    padding:5px 10px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:darkred;
+}

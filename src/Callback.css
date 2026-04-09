@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  background: linear-gradient(135deg, #4f46e5, #7c3aed, #db2777);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.callback-container {
+  /* Size */
+  width: 50vw;
+  height: 50vh;
+  max-width: 90vw;
+  padding: 36px 32px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.callback-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+
+.callback-container input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 12px 14px;
+  font-size: 16px;
+
+  border: 2px solid #c7d2fe; 
+  border-radius: 10px;
+  outline: none;
+  background-color: #f5f3ff;
+  color: #1e1b4b;
+  margin-bottom: 14px;
+  transition: border-color 0.3s ease;
+}
+.callback-container input:focus {
+  border-color: #6366f1;
+  background-color: #ede9fe;
+}
+.callback-container button {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: white;
+  margin-bottom: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.callback-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+.callback-container button:active {
+  transform: translateY(0px);
+}
+.items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.items-container div {
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+
+  background: linear-gradient(90deg, #e0e7ff, #ede9fe);
+  color: #3730a3;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.items-container div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.25);
+}
+.dark-item {
+  background: linear-gradient(90deg, #312e81, #4c1d95);
+  color: #c7d2fe;
+}
